@@ -110,11 +110,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/jeanclaude-aventures.com.ico",
     "slug": "les-aventures-de-jean-claude",
     "status": "down",
-    "uptime": "99.98%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.98%",
+    "uptime": "99.94%",
+    "uptimeDay": "89.73%",
+    "uptimeWeek": "98.53%",
+    "uptimeMonth": "99.66%",
+    "uptimeYear": "99.94%",
     "time": 578,
     "timeDay": 0,
     "timeWeek": 378,
@@ -123,7 +123,7 @@
     "dailyMinutesDown": {
       "2026-04-04": 24,
       "2026-05-19": 36,
-      "2026-12-14": 0
+      "2026-12-14": 148
     }
   },
   {
