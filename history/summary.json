@@ -13,7 +13,7 @@
     "time": 868,
     "timeDay": 969,
     "timeWeek": 932,
-    "timeMonth": 859,
+    "timeMonth": 861,
     "timeYear": 868,
     "dailyMinutesDown": {
       "2026-09-30": 504
@@ -33,7 +33,7 @@
     "time": 764,
     "timeDay": 1069,
     "timeWeek": 806,
-    "timeMonth": 794,
+    "timeMonth": 796,
     "timeYear": 764,
     "dailyMinutesDown": {}
   },
@@ -74,7 +74,7 @@
     "time": 353,
     "timeDay": 477,
     "timeWeek": 325,
-    "timeMonth": 336,
+    "timeMonth": 338,
     "timeYear": 353,
     "dailyMinutesDown": {
       "2026-04-25": 18,
@@ -98,7 +98,7 @@
     "time": 434,
     "timeDay": 453,
     "timeWeek": 384,
-    "timeMonth": 354,
+    "timeMonth": 353,
     "timeYear": 434,
     "dailyMinutesDown": {
       "2026-05-19": 36
@@ -109,21 +109,22 @@
     "url": "https://jeanclaude-aventures.com",
     "icon": "https://icons.duckduckgo.com/ip3/jeanclaude-aventures.com.ico",
     "slug": "les-aventures-de-jean-claude",
-    "status": "down",
-    "uptime": "99.46%",
-    "uptimeDay": "0.00%",
-    "uptimeWeek": "80.78%",
-    "uptimeMonth": "95.58%",
-    "uptimeYear": "99.46%",
-    "time": 578,
-    "timeDay": 0,
-    "timeWeek": 380,
-    "timeMonth": 410,
-    "timeYear": 578,
+    "status": "up",
+    "uptime": "99.26%",
+    "uptimeDay": "0.01%",
+    "uptimeWeek": "73.24%",
+    "uptimeMonth": "93.84%",
+    "uptimeYear": "99.26%",
+    "time": 579,
+    "timeDay": 589,
+    "timeWeek": 415,
+    "timeMonth": 414,
+    "timeYear": 579,
     "dailyMinutesDown": {
       "2026-04-04": 24,
       "2026-05-19": 36,
-      "2026-12-15": 1129,
+      "2026-12-16": 449,
+      "2026-12-15": 1440,
       "2026-12-14": 809
     }
   },
